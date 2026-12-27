@@ -18,7 +18,7 @@ dirs = "7.0.0"
 keyring = "4.1.2"
 ratatui = "0.30.2"
 reqwest = { version = "0.13.4", features = ["json", "stream"] }
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 semver = "1"
 sha2 = "0.11"
 serde = { version = "1.0.228", features = ["derive"] }
